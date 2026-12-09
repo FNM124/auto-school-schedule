@@ -1,1 +1,8 @@
-System Error: SYSTEM_ERROR: Could not find header 'ΠΕΜΠΤΗ' in PDF.
+--- VERIFIED ΠΕΜΠΤΗ SCHEDULE ---
+Hour 1: ΓΟΥΡΓΟΥΛΗ (Β3)
+Hour 2: ΑΠΟΣΤΟΛΟΥ (Β3)
+Hour 3: ΑΠΟΣΤΟΛΟΥ (Β3)
+Hour 4: ΝΤΟΚΟΥΖΗΣ (Β3)
+Hour 5: ΓΙΑΚΟΥΜΕΛΟΥ (Β3)
+Hour 6: ΣΩΤΗΡΙΟΥ (Β3)
+Hour 7: 
